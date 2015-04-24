@@ -14,7 +14,7 @@ The O-Zone App is only available on an Android mobile for platform phones and ta
 
 
 ### Installation
-Currently, the O-Zone app is not available on the Play Store. To install, navigate to the project’s releases directory from our repository home page on [GitHub](https://github.com/Overland-TSA/SoftwareDev2015/releases). Via either USB or wireless connection, download the OverlandApp.apk file onto your mobile device. Open it with “Package installer”. Package installer will install the O-Zone app onto your, but you may have to change settings to allow installing apps from unknown sources.
+Currently, the O-Zone app is not available on the Play Store. To install, navigate to the project’s releases directory from our repository home page on [GitHub](https://github.com/Overland-TSA/SoftwareDev2015/releases). Via either USB or wireless connection, download the OverlandApp.apk file onto your mobile device. Open it with “Package installer”. Package installer will install the O-Zone app onto your device, but you may have to change settings to allow installing apps from unknown sources.
 
 
 ### Opening O-Zone
